@@ -1,0 +1,428 @@
+new = new sets
+GameID | User(s)
+
+-------
+
+rev = revisions
+GameID | Status | User(s)
+
+C = Canceled
+D = Demotion (Completed)
+F = Finished
+W = WIP
+N = new
+
+-------
+
+res = rescores
+GameID | Before | After
+
+-------
+
+art = badge and icons
+GameID | Type | User(s) | Before | After
+
+I = Icon
+B = Badge
+
+-----------------------------------------------------------------------------
+
+new	41277	Gudra
+new	16674	KiwiTaco
+new	9096	kiichan
+new	16669	TheXIIIthX
+new	45048	Verros
+new	31918	Julysse
+new	34172	abdalin
+new	22727	AshMetalRaf
+new	15080	strawmoon
+new	43627	TheScarletDevil
+new	38644	iPodwithnomusic
+new	778	yellowtail
+new	17417	ZeeRA
+new	3251	WanderingHeiho
+new	45029	WanderingHeiho
+new	37828	TheScarletDevil
+new	27824	TheUberCamper
+new	12965	HardSonicStorm
+new	7289	Prims
+new	1563	WheelsAndWhirls
+new	42494	PS2Hagrid
+new	44728	carlosrhv
+new	45079	carlosrhv
+new	34054	Layton authorblues
+new	19219	Advent
+new	33609	RyCuLe
+new	38256	Biendeo
+new	38257	Biendeo
+new	38568	Verros
+new	7689	P3RFECT
+new	5260	adrianusk
+new	13598	MendinoBR
+new	20711	Dws18
+new	45053	SpringRO
+new	45071	SpringRO
+new	45070	SpringRO
+new	45069	SpringRO
+new	45068	SpringRO
+new	45067	SpringRO
+new	45066	SpringRO
+new	45065	SpringRO
+new	45064	SpringRO
+new	45063	SpringRO
+new	45062	SpringRO
+new	45061	SpringRO
+new	45060	SpringRO
+new	45059	SpringRO
+new	45058	SpringRO
+new	45057	SpringRO
+new	45056	SpringRO
+new	45055	SpringRO
+new	45054	SpringRO
+new	45052	SpringRO
+new	45051	SpringRO
+new	44031	SpringRO
+new	45085	PS2Hagrid
+new	2607	nopeaceatall
+new	17802	Distort8936
+new	41185	BEXUS
+new	20066	Minish
+new	8856	Jerdan
+new	25996	LilCutieSophia
+new	45076	TheMysticalOne
+new	35536	Meatbro
+new	13331	Dws18
+new	9135	dizzydelta
+new	35966	AxlHenriquez
+new	34395	TheXIIIthX
+new	45073	Pie345
+new	9969	blobdash
+new	4746	adrianusk
+new	22457	TheScarletDevil
+new	21014	AshMetalRaf
+new	45167	MiguelsoaresGames2
+new	34512	Blueby
+new	44529	AlexHylian
+new	45174	adrianusk
+new	33385	kiichan
+new	33386	kiichan
+new	45078	kiichan
+new	45082	kiichan
+new	28321	horizonxi SlashTangent
+new	28409	horizonxi SlashTangent
+new	28414	horizonxi SlashTangent
+new	28421	horizonxi SlashTangent
+new	28422	horizonxi
+new	28420	horizonxi
+new	86	TheJediSonic
+new	24605	PS2Hagrid
+new	34567	AaronDobbe
+new	41175	BEXUS
+new	25702	suspect15
+new	4284	Vofel
+new	45175	PS2Hagrid
+new	31481	Alice
+new	17192	FakeBigWeld
+new	7689	P3RFECT
+new	9098	jhonen124
+new	38658	Xelrog
+new	45319	authorblues
+new	45256	AlexHylian
+new	23035	Cnat
+new	35725	Verros
+new	5839	Distort8936
+new	18411	pengboy08
+new	30224	Mendil
+new	39604	Landy
+new	16920	lagoooona
+new	37962	blobdash
+new	22502	Julysse
+new	4354	RyCuLe
+new	3550	Yzips
+new	45166	Meatbro
+new	27400	AlexHylian
+new	25403	Saque
+new	8267	OGblue4
+new	41219	Quenthel
+new	45795	PaulGoesDEV
+new	27735	RyCuLe
+new	28270	lizstar
+new	43585	lizstar
+new	45074	KiwiTaco
+new	57	KiwiTaco
+new	45169	AxlHenriquez
+new	36940	AlexHylian
+new	41276	authorblues lizstar
+new	35361	Layton
+new	22119	adrianusk
+new	17456	Meatbro
+new	34475	RyCuLe
+new	30315	Goodbite
+new	4783	Julysse
+new	15674	boutiz
+new	31707	Aaamdacuaga
+new	13683	MGNS8M
+new	37813	ZSADfghjk
+new	10323	Blumzeira
+new	26668	WheelsAndWhirls
+new	1534	drunkatgt
+new	17030	LilCutieSophia
+new	30512	Distort8936
+new	5871	Kortiki
+new	33741	LilCutieSophia
+new	2574	adrianusk
+new	38983	LordAndrew
+new	38528	LilCutieSophia
+new	38389	xClawz
+new	26334	LadyNadia
+new	38984	ZintheDestroyr
+new	38444	lagoooona
+new	38391	Julysse
+new	1703	ZintheDestroyr
+new	38994	MiguelsoaresGames2
+new	9777	ZintheDestroyr
+new	38529	Sniwott
+new	4971	RotoMola
+new	38448	TheScarletDevil
+new	39038	RotoMola
+new	39015	Psyql
+new	39032	WheelsAndWhirls
+new	12851	KiwiTaco
+new	27833	Verros
+new	44948	KiwiTaco
+new	16117	KiwiTaco
+new	39024	KiwiTaco
+new	38610	Psyql
+new	38244	OpheliaEnigma
+new	5672	KiwiTaco
+new	38583	Verros
+new	41195	KiwiTaco
+new	5674	KiwiTaco
+new	41196	KiwiTaco
+new	39031	KiwiTaco
+new	38246	KiwiTaco
+new	6292	TheScarletDevil
+new	46261	TheScarletDevil
+new	38077	KiwiTaco
+new	14082	Raeyene
+new	38243	Empovyle
+new	38634	Empovyle
+new	5264	lizstar
+new	5231	Cnat
+new	43566	TheScarletDevil
+new	14234	Cnat
+new	38584	Cnat
+new	4821	lizstar
+new	38445	TheMysticalOne
+new	5849	TheMysticalOne
+new	38973	zaydoc
+new	14080	zaydoc
+new	46262	TheScarletDevil
+new	38388	zaydoc
+new	14869	zaydoc
+new	39020	TheScarletDevil
+new	39033	Sutarion
+new	5547	Sutarion
+new	14083	Siallus
+new	46143	PS2Hagrid
+new	32980	Jamiras
+new	38995	Jamiras
+new	7052	quirky0992
+new	41206	solidification
+new	39029	TheXIIIthX
+new	38501	Gudra
+new	16116	Gudra
+new	27580	Gudra
+new	12854	Mendil
+new	38987	Mendil
+new	6821	adrianusk
+new	39000	Prims
+new	38446	Prims
+new	20791	suspect15
+new	11883	suspect15
+new	2112	ASolidSnack
+new	45231	TheScarletDevil
+new	2920	Sniwott
+new	28411	horizonxi SlashTangent
+new	28410	horizonxi SlashTangent
+new	28413	horizonxi SlashTangent
+new	28416	horizonxi SlashTangent
+new	28417	horizonxi
+new	41269	iPodwithnomusic
+new	38974	Maximdraco
+new	38500	Salva64bits
+
+
+
+rev	11278	W	ryoxd
+rev	6955	W	Maximdraco
+rev	20362	W	Homuki
+rev	554	W	iPodwithnomusic
+rev	1887	W	Yanbetari
+rev	7212	W	Layton
+rev	9983	F	JustLilith
+rev	12638	F	Cnat
+rev	2805	N	Xalerzyx
+rev	767	N	Prims
+rev	16057	F	Verros
+rev	1808	F	KiwiTaco
+rev	791	C	Delmaru
+rev	583	N	Julysse
+rev	421	N	Cnat	
+rev	2664	N	carlosrhv
+rev	4680	F	xnaivx
+rev	669	N	KiwiTaco
+rev	82	N	ZintheDestroyer
+rev	1642	F	Verros
+rev	20736	F	FBernkastelKues
+rev	11352	F	Pilzkopf
+rev	3651	F	Verros
+
+
+
+res	2805	1340	1366
+res	9983	906	908
+
+
+
+art	34581	I	ChaoticAdventure	https://media.retroachievements.org/Images/121978.png	https://media.retroachievements.org/Images/163506.png
+art	793	I	Pato300	https://media.retroachievements.org/Images/044233.png	https://media.retroachievements.org/Images/163507.png
+art	8484	I	Capivara	https://media.retroachievements.org/Images/062543.png	https://media.retroachievements.org/Images/163713.png
+art	19217	I	MajinVerox	https://media.retroachievements.org/Images/072311.png	https://media.retroachievements.org/Images/163714.png
+art	8998	I	Frenchy70	https://media.retroachievements.org/Images/066576.png	https://media.retroachievements.org/Images/163715.png
+art	23	I	berti	https://media.retroachievements.org/Images/087732.png	https://media.retroachievements.org/Images/163716.png
+art	15162	I	Frenchy70	https://media.retroachievements.org/Images/125974.png	https://media.retroachievements.org/Images/163944.png
+art	557	I	Pato300	https://media.retroachievements.org/Images/044234.png	https://media.retroachievements.org/Images/163945.png
+art	794	I	Pato300	https://media.retroachievements.org/Images/044235.png	https://media.retroachievements.org/Images/163946.png
+art	383	I	berti	https://media.retroachievements.org/Images/093942.png	https://media.retroachievements.org/Images/164186.png
+art	3254	I	tsumiki	https://media.retroachievements.org/Images/028481.png	https://media.retroachievements.org/Images/164187.png
+art	3146	B	Flakekirby27	https://i.ibb.co/39hzm9kF/SSS-OLD.png	https://i.ibb.co/KcQXSfvn/SSS-NEW.png
+art	3146	I	Flakekirby27	https://media.retroachievements.org/Images/064717.png	https://media.retroachievements.org/Images/164189.png
+art	17056	I	ChiiniiTheComet	https://media.retroachievements.org/Images/074401.png	https://media.retroachievements.org/Images/164190.png
+art	15972	B	Flakekirby27	https://i.ibb.co/k2Dd77bp/RHA-OLD.png	https://i.ibb.co/Q73BQDSr/RHA-NEW.png
+art	1466	B	Flakekirby27	https://i.ibb.co/4gwSY6yb/DK-OLD.png	https://i.ibb.co/j9nrjVQ1/DK-NEW.png
+art	1466	I	Flakekirby27	https://media.retroachievements.org/Images/024799.png	https://media.retroachievements.org/Images/164222.png
+art	13997	I	ratazanga	https://media.retroachievements.org/Images/074240.png	https://media.retroachievements.org/Images/164224.png
+art	332	I	Frenchy70	https://media.retroachievements.org/Images/006314.png	https://media.retroachievements.org/Images/164363.png
+art	13246	I	ratazanga	https://media.retroachievements.org/Images/039186.png	https://media.retroachievements.org/Images/164364.png
+art	768	I	AppleAndo	https://media.retroachievements.org/Images/158591.png	https://media.retroachievements.org/Images/164368.png
+art	18173	I	CaptStache	https://media.retroachievements.org/Images/084493.png	https://media.retroachievements.org/Images/164366.png
+art	20596	I	ChiiniiTheComet	https://media.retroachievements.org/Images/062437.png	https://media.retroachievements.org/Images/164367.png
+art	1465	B	Flakekirby27	https://i.ibb.co/Gmtp2Tg/DKJR-OLD.png	https://i.ibb.co/zh2Gw9dL/DKJR-NEW.png
+art	708	I	Flakekirby27	https://media.retroachievements.org/Images/109393.png	https://media.retroachievements.org/Images/164369.png
+art	14928	I	S4NSAN	https://media.retroachievements.org/Images/086990.png	https://media.retroachievements.org/Images/164480.png
+art	242	I	Moh4wk	https://media.retroachievements.org/Images/035303.png	https://media.retroachievements.org/Images/164481.png
+art	242	B	Moh4wk	https://i.ibb.co/gZ55pTG1/qwx3VFd.png	https://i.ibb.co/dsV3dHb2/ek48q-NM.png
+art	37927	B	Flakekirby27	https://i.ibb.co/b5vFwwL4/KS-OLD.png	https://i.ibb.co/Qjn95sKy/KS-NEW.png
+art	35126	I	MajinVerox	https://media.retroachievements.org/Images/119316.png	https://media.retroachievements.org/Images/164612.png
+art	1882	I	bruhxva	https://media.retroachievements.org/Images/012851.png	https://media.retroachievements.org/Images/164613.png
+art	558	I	ChiiniiTheComet	https://media.retroachievements.org/Images/061087.png	https://media.retroachievements.org/Images/164804.png
+art	1910	I	bruhxva	https://media.retroachievements.org/Images/012926.png	https://media.retroachievements.org/Images/164887.png
+art	10950	B	boutiz	https://i.ibb.co/M5J0RSV3/u-TV1u-A6.png	https://i.ibb.co/QgK4YRD/v-KGPlv-Z.png
+art	768	I	Capivara	https://media.retroachievements.org/Images/158590.png	https://media.retroachievements.org/Images/164805.png
+art	768	I	Capivara	https://media.retroachievements.org/Images/164368.png	https://media.retroachievements.org/Images/164806.png
+art	1622	I	CaptStache	https://media.retroachievements.org/Images/108434.png	https://media.retroachievements.org/Images/164808.png
+art	708	I	Flakekirby27	https://i.ibb.co/F4B75Y1k/KPL-OLD.png	https://i.ibb.co/v6vz13gN/KPL-NEW.png
+art	1712	I	bruhxva	https://media.retroachievements.org/Images/102339.png	https://media.retroachievements.org/Images/164809.png
+art	14289	I	bruhxva	https://media.retroachievements.org/Images/064555.png	https://media.retroachievements.org/Images/164810.png
+art	14852	I	Napolitoto	https://media.retroachievements.org/Images/105566.png	https://media.retroachievements.org/Images/164811.png
+art	31918	I	SegaDZTVEJam	https://media.retroachievements.org/Images/163704.png	https://media.retroachievements.org/Images/164953.png
+art	1836	I	bruhxva	https://media.retroachievements.org/Images/049124.png	https://media.retroachievements.org/Images/164954.png
+art	708	I	Hawkow	https://media.retroachievements.org/Images/164369.png	https://media.retroachievements.org/Images/164955.png
+art	5360	B	Flakekirby27	https://i.ibb.co/tpHjS94b/image.png	https://i.ibb.co/rRz1mxgm/AB-NEW-ALT.png
+art	1718	I	Frenchy70	https://media.retroachievements.org/Images/012216.png	https://media.retroachievements.org/Images/164956.png
+art	35126	I	Hawkow	https://media.retroachievements.org/Images/164612.png	https://media.retroachievements.org/Images/164957.png
+art	24348	I	ChiiniiTheComet	https://media.retroachievements.org/Images/073478.png	https://media.retroachievements.org/Images/165009.png
+art	6738	I	glassSoldier	https://media.retroachievements.org/Images/045352.png	https://media.retroachievements.org/Images/165192.png
+art	2542	I	MendinoBR	https://media.retroachievements.org/Images/000001.png	https://media.retroachievements.org/Images/165010.png
+art	13053	I	ChiiniiTheComet	https://media.retroachievements.org/Images/060627.png	https://media.retroachievements.org/Images/165193.png
+art	16	I	Frenchy70	https://media.retroachievements.org/Images/000860.png	https://media.retroachievements.org/Images/165194.png
+art	11318	I	boutiz	https://media.retroachievements.org/Images/029487.png	https://media.retroachievements.org/Images/165196.png
+art	1883	B	bruhxva	https://i.ibb.co/7dGWRY5k/Power-Blade-1-Current-Badges.png	https://i.ibb.co/hJ9gB3MV/Power-Blade-1-Contender-Badges-Collage.png
+art	13134	I	berti	https://media.retroachievements.org/Images/018945.png	https://media.retroachievements.org/Images/165390.png
+art	5152	I	berti	https://media.retroachievements.org/Images/086287.png	https://media.retroachievements.org/Images/165197.png
+art	17540	I	boutiz	https://media.retroachievements.org/Images/048857.png	https://media.retroachievements.org/Images/165198.png
+art	10504	I	AppleAndo	https://media.retroachievements.org/Images/034744.png	https://media.retroachievements.org/Images/165391.png
+art	355	I	ChiiniiTheComet	https://media.retroachievements.org/Images/059119.png	https://media.retroachievements.org/Images/165392.png
+art	355	I	ChiiniiTheComet	https://media.retroachievements.org/Images/072073.png	https://media.retroachievements.org/Images/165393.png
+art	355	I	ChiiniiTheComet	https://media.retroachievements.org/Images/129702.png	https://media.retroachievements.org/Images/165394.png
+art	10255	I	Inirdin	https://media.retroachievements.org/Images/055462.png	https://media.retroachievements.org/Images/165395.png
+art	19219	I	vhansd	https://media.retroachievements.org/Images/151116.png	https://media.retroachievements.org/Images/165396.png
+art	342	I	berti	https://media.retroachievements.org/Images/038427.png	https://media.retroachievements.org/Images/165513.png
+art	6379	I	berti	https://media.retroachievements.org/Images/017174.png	https://media.retroachievements.org/Images/165399.png
+art	7437	I	berti	https://media.retroachievements.org/Images/053967.png	https://media.retroachievements.org/Images/165397.png
+art	9427	I	AppleAndo	https://media.retroachievements.org/Images/031464.png	https://media.retroachievements.org/Images/165398.png
+art	1536	I	ChiiniiTheComet	https://media.retroachievements.org/Images/001846.png	https://media.retroachievements.org/Images/165514.png
+art	1673	I	berti	https://media.retroachievements.org/Images/109498.png	https://media.retroachievements.org/Images/165515.png
+art	7098	I	zxmega	https://media.retroachievements.org/Images/124573.png	https://media.retroachievements.org/Images/165681.png
+art	3861	I	zxmega	https://media.retroachievements.org/Images/023165.png	https://media.retroachievements.org/Images/165682.png
+art	25727	I	zxmega	https://media.retroachievements.org/Images/089101.png	https://media.retroachievements.org/Images/165683.png
+art	3478	I	zxmega	https://media.retroachievements.org/Images/075418.png	https://media.retroachievements.org/Images/165684.png
+art	1627	I	LilCutieSophia	https://i.ibb.co/q3bxPN1N/image.png	https://i.ibb.co/fYjxHKff/imajhkgghjkge.png
+art	1672	I	bruhxva	https://media.retroachievements.org/Images/012099.png	https://media.retroachievements.org/Images/165685.png
+art	1103	I	berti	https://media.retroachievements.org/Images/026005.png	https://media.retroachievements.org/Images/165876.png
+art	9093	I	Gollawiz	https://media.retroachievements.org/Images/086478.png	https://media.retroachievements.org/Images/165877.png
+art	9093	I	Gollawiz	https://media.retroachievements.org/Images/086477.png	https://media.retroachievements.org/Images/165879.png
+art	9093	I	Gollawiz	https://media.retroachievements.org/Images/086476.png	https://media.retroachievements.org/Images/165881.png
+art	18321	I	MrDeathxxx	https://media.retroachievements.org/Images/118495.png	https://media.retroachievements.org/Images/165882.png
+art	14087	I	AppleAndo	https://media.retroachievements.org/Images/130111.png	https://media.retroachievements.org/Images/165980.png
+art	14357	I	wariodyssey	https://media.retroachievements.org/Images/087270.png	https://media.retroachievements.org/Images/165981.png
+art	3005	I	Teddy1991	https://media.retroachievements.org/Images/080728.png	https://media.retroachievements.org/Images/166090.png
+art	13353	I	ChaoticAdventure	https://media.retroachievements.org/Images/074169.png	https://media.retroachievements.org/Images/166091.png
+art	947	I	Frenchy70	https://media.retroachievements.org/Images/052903.png	https://media.retroachievements.org/Images/166235.png
+art	34905	I	JarkSpore	https://media.retroachievements.org/Images/118642.png	https://media.retroachievements.org/Images/166092.png
+art	11282	I	Capivara	https://media.retroachievements.org/Images/107023.png	https://media.retroachievements.org/Images/166236.png
+art	14763	B	Flakekirby27	https://i.ibb.co/JWkJjqHz/Minimum-Jumps-Challenge-Old.png	https://i.ibb.co/ZpjF1D4Q/Minimum-Jumps-Challenge-New.png
+art	11811	I	ChiiniiTheComet	https://media.retroachievements.org/Images/051580.png	https://media.retroachievements.org/Images/166237.png
+art	21006	I	ZeeRA	https://media.retroachievements.org/Images/077158.png	https://media.retroachievements.org/Images/166498.png
+art	16	I	Frenchy70	https://media.retroachievements.org/Images/165194.png	https://media.retroachievements.org/Images/166552.png
+art	11919	I	ChiiniiTheComet	https://media.retroachievements.org/Images/095997.png	https://media.retroachievements.org/Images/166553.png
+art	18067	I	PolyesterSpiderMan	https://media.retroachievements.org/Images/064779.png	https://media.retroachievements.org/Images/166554.png
+art	947	I	Frenchy70	https://media.retroachievements.org/Images/166235.png	https://media.retroachievements.org/Images/166555.png
+art	28141	I	dyreschlock	https://media.retroachievements.org/Images/124453.png	https://media.retroachievements.org/Images/166556.png
+art	21878	I	PolyesterSpiderMan	https://media.retroachievements.org/Images/074314.png	https://media.retroachievements.org/Images/166677.png
+art	6695	B	ChaoticAdventure	https://i.ibb.co/HLDShsQW/Old-Undercover-Cops-Gaiden.png	https://i.ibb.co/27Y34W2Z/New-Undercover-Cops-Gaiden.png
+art	1594	I	ChiiniiTheComet	https://media.retroachievements.org/Images/051197.png	https://media.retroachievements.org/Images/166678.png
+art	4764	I	ChiiniiTheComet	https://media.retroachievements.org/Images/013680.png	https://media.retroachievements.org/Images/166916.png
+art	2692	I	zxmega	https://media.retroachievements.org/Images/068547.png	https://media.retroachievements.org/Images/166917.png
+art	15437	I	zxmega	https://media.retroachievements.org/Images/089896.png	https://media.retroachievements.org/Images/166918.png
+art	4755	I	ngoomie	https://media.retroachievements.org/Images/063177.png	https://media.retroachievements.org/Images/166919.png
+art	25463	I	LilCutieSophia	https://media.retroachievements.org/Images/088813.png	https://media.retroachievements.org/Images/166920.png
+art	332	I	Verros	https://i.ibb.co/cH91fmj/Zero-Old.png	https://i.ibb.co/7dDtgvxQ/Zero-New.png
+art	29874	I	ChiiniiTheComet	https://media.retroachievements.org/Images/098061.png	https://media.retroachievements.org/Images/166921.png
+art	8031	I	zxmega	https://media.retroachievements.org/Images/070041.png	https://media.retroachievements.org/Images/167023.png
+art	3762	I	zxmega	https://media.retroachievements.org/Images/125961.png	https://media.retroachievements.org/Images/167024.png
+art	18342	I	zxmega	https://media.retroachievements.org/Images/073610.png	https://media.retroachievements.org/Images/167025.png
+art	30902	I	Frenchy70	https://media.retroachievements.org/Images/104348.png	https://media.retroachievements.org/Images/167026.png
+art	6609	I	ZeeRA	https://media.retroachievements.org/Images/081842.png	https://media.retroachievements.org/Images/167027.png
+art	2347	I	AppleAndo	https://media.retroachievements.org/Images/060822.png	https://media.retroachievements.org/Images/167156.png
+art	4820	I	ChiiniiTheComet	https://media.retroachievements.org/Images/013734.png	https://media.retroachievements.org/Images/167158.png
+art	2425	I	RedFoxRara	https://media.retroachievements.org/Images/068545.png	https://media.retroachievements.org/Images/167159.png
+art	2805	B	boutiz	https://i.ibb.co/8nrHNvpv/sdfhsdhjfg.png	https://i.ibb.co/4wPZKsLX/gauntlet-template.png
+art	18644	I	dyreschlock	https://media.retroachievements.org/Images/083201.png	https://media.retroachievements.org/Images/167326.png
+art	963	I	berti	https://media.retroachievements.org/Images/114169.png	https://media.retroachievements.org/Images/167327.png
+art	964	I	berti	https://media.retroachievements.org/Images/052573.png	https://media.retroachievements.org/Images/167328.png
+art	9045	I	ChiiniiTheComet	https://media.retroachievements.org/Images/029836.png	https://media.retroachievements.org/Images/167329.png
+art	2588	I	Akirazord	https://media.retroachievements.org/Images/121536.png	https://media.retroachievements.org/Images/167330.png
+art	29083	I	Foolacetic	https://media.retroachievements.org/Images/093650.png	https://media.retroachievements.org/Images/167331.png
+art	15437	I	zxmega	https://media.retroachievements.org/Images/166918.png	https://media.retroachievements.org/Images/167332.png
+art	1501	I	Frenchy70	https://media.retroachievements.org/Images/110964.png	https://media.retroachievements.org/Images/167333.png
+art	14808	B	GatoMago	https://i.ibb.co/mCw8RQTt/Sonic-Colors-Current.png	https://i.ibb.co/m5BT1CJ3/Sonic-Colors-New.png
+art	3532	I	FlareGamer64	https://media.retroachievements.org/Images/106858.png	https://media.retroachievements.org/Images/167334.png
+art	10678	I	Frenchy70	https://media.retroachievements.org/Images/111026.png	https://media.retroachievements.org/Images/167335.png
+art	20555	I	dyreschlock	https://media.retroachievements.org/Images/062290.png	https://media.retroachievements.org/Images/167336.png
+art	7871	I	ngoomie	https://media.retroachievements.org/Images/057084.png	https://media.retroachievements.org/Images/167489.png
+art	1765	I	Frenchy70	https://media.retroachievements.org/Images/050405.png	https://media.retroachievements.org/Images/167490.png
+art	2589	I	Akirazord	https://media.retroachievements.org/Images/122120.png	https://media.retroachievements.org/Images/167491.png
+art	30315	I	ChiiniiTheComet	https://media.retroachievements.org/Images/166348.png	https://media.retroachievements.org/Images/167645.png
+art	4933	I	Frenchy70	https://media.retroachievements.org/Images/064429.png	https://media.retroachievements.org/Images/167646.png
+art	41261	I	Verros	https://media.retroachievements.org/Images/153056.png	https://media.retroachievements.org/Images/167647.png
+art	3651	B	Verros	https://i.ibb.co/Gvv1PVqQ/Nutz-Collage1.png	https://i.ibb.co/5g1dk4Hb/Nutz-Collage3.png
+art	82	B	ZintheDestroyr	https://i.ibb.co/qFnqTy00/Road-Rash-Current.png	https://i.ibb.co/8LwwgCwh/Road-Rash-Contender.png
+art	16346	I	Vashwave	https://media.retroachievements.org/Images/057557.png	https://media.retroachievements.org/Images/167928.png
+art	2807	I	KnockerKrazy	https://media.retroachievements.org/Images/078143.png	https://media.retroachievements.org/Images/167929.png
+art	14041	I	berti	https://media.retroachievements.org/Images/054996.png	https://media.retroachievements.org/Images/168083.png
+art	32667	I	berti	https://media.retroachievements.org/Images/116353.png	https://media.retroachievements.org/Images/168084.png
+art	315	I	berti	https://media.retroachievements.org/Images/045078.png	https://media.retroachievements.org/Images/168085.png
+art	2382	I	berti	https://media.retroachievements.org/Images/044995.png	https://media.retroachievements.org/Images/168086.png
+art	19138	I	Teddy1991	https://media.retroachievements.org/Images/080738.png	https://media.retroachievements.org/Images/168087.png

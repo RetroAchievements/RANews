@@ -313,15 +313,25 @@ textarea {
 /* Interactive
    ========================================================================== */
 
-/*
+/**
  * Add the correct display in Edge, IE 10+, and Firefox.
  */
 
 details {
   display: block;
+  border-style: solid;
+  border-width: 1px;
+  padding: 5px 5px 5px 5px;
 }
 
-/*
+details[open] summary {
+  color: #fff;
+  text-shadow: 0 0 8px #fff;
+  font-weight: bold;
+  background: #000a;
+}
+
+/**
  * Add the correct display in all browsers.
  */
 
