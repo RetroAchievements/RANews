@@ -84,16 +84,16 @@ Check out the top 25 achievement creators from this month.
 | 9    | {% rauserpic lizstar %}         | 136          |
 | 10   | {% rauserpic lagoooona %}       | 132          |
 | 11   | {% rauserpic carlosrhv %}       | 128          |
-| 12   | {% rauserpic Player1041 %}      | 120          |
+| 12   | {% rauserpicalt PS2Hagrid, Player1041 %}      | 120          |
 | 13   | {% rauserpic RyCuLe %}          | 116          |
 | 14   | {% rauserpic iPodwithnomusic %} | 116          |
 | 15   | {% rauserpic Julysse %}         | 114          |
 | 16   | {% rauserpic Layton %}          | 108          |
-| 17   | {% rauserpic SuperMeatBro %}    | 105          |
+| 17   | {% rauserpicalt Meatbro, SuperMeatBro %}    | 105          |
 | 18   | {% rauserpic adrianusk %}       | 99           |
 | 19   | {% rauserpic Mendil %}          | 96           |
 | 20   | {% rauserpic Distort8936 %}     | 94           |
-| 21   | {% rauserpic AlexGatao %}       | 85           |
+| 21   | {% rauserpicalt AlexHylian, AlexGatao %}       | 85           |
 | 22   | {% rauserpic BEXUS %}           | 81           |
 | 23   | {% rauserpic kiichan %}         | 71           |
 | 24   | {% rauserpic WheelsAndWhirls %} | 61           |
@@ -106,24 +106,24 @@ Check out some stats regarding unlocks and points awarded by the developers. Inc
 | ---- | ----------------------------------- | --------------- | -------------- | -------------------- |
 | 1    | {% rauserpic SpringRO %}            | 387,415         | 2,943,636      | 8,280,905            |
 | 2    | {% rauserpic Delmaru %}             | 89,322          | 450,951        | 2,014,275            |
-| 3    | {% rauserpic Bryan1150 %}           | 72,383          | 430,553        | 2,158,661            |
+| 3    | {% rauserpicalt Brylefi, Bryan1150 %}           | 72,383          | 430,553        | 2,158,661            |
 | 4    | {% rauserpic Brian %}               | 72,101          | 524,410        | 1,438,141            |
 | 5    | {% rauserpic SporyTike %}           | 71,487          | 418,991        | 1,673,008            |
 | 6    | {% rauserpic suspect15 %}           | 65,213          | 432,665        | 2,121,981            |
 | 7    | {% rauserpic RAEvents %}            | 62,286          | 78,037         | 859,701              |
-| 8    | {% rauserpic Snow %}                | 59,987          | 303,240        | 1,335,543            |
-| 9    | {% rauserpic televandalist %}       | 57,048          | 432,529        | 1,540,106            |
+| 8    | {% rauserpicalt SnowPin, Snow %}                | 59,987          | 303,240        | 1,335,543            |
+| 9    | {% rauserpicalt tele, televandalist %}       | 57,048          | 432,529        | 1,540,106            |
 | 10   | {% rauserpic Gollawiz %}            | 54,391          | 342,267        | 1,390,338            |
 | 11   | {% rauserpic horizonxi %}           | 53,195          | 1,151,938      | 29,593,047           |
 | 12   | {% rauserpic GalacticSpear %}       | 51,853          | 409,386        | 1,967,066            |
-| 13   | {% rauserpic ThatAmericanSlacker %} | 51,315          | 356,902        | 794,613              |
+| 13   | {% rauserpicalt AmericanSlacker, ThatAmericanSlacker %} | 51,315          | 356,902        | 794,613              |
 | 14   | {% rauserpic timenoe %}             | 48,980          | 413,203        | 2,488,458            |
 | 15   | {% rauserpic TeddyWestside %}       | 48,463          | 284,816        | 793,715              |
 | 16   | {% rauserpic blendedsea %}          | 46,603          | 237,963        | 1,102,824            |
 | 17   | {% rauserpic dude1286 %}            | 44,649          | 365,057        | 755,172              |
 | 18   | {% rauserpic Blazekickn %}          | 43,261          | 270,313        | 2,702,519            |
 | 19   | {% rauserpic Gudra %}               | 41,924          | 213,870        | 1,155,318            |
-| 20   | {% rauserpic AlexGatao %}           | 41,121          | 291,188        | 2,637,489            |
+| 20   | {% rauserpicalt AlexHylian, AlexGatao %}           | 41,121          | 291,188        | 2,637,489            |
 | 21   | {% rauserpic Dexterspet %}          | 40,608          | 235,068        | 588,246              |
 | 22   | {% rauserpic voiceofautumn %}       | 40,440          | 231,035        | 710,423              |
 | 23   | {% rauserpic Altomar %}             | 37,389          | 248,094        | 713,432              |
@@ -227,12 +227,12 @@ Check out who has the most achievement unlocks, points, retro points, and master
 | 17   | {% rauserpic Taylus %}        | 1,541        | 7,980  | 27,890       | 29             |
 | 18   | {% rauserpic Excessiveiser %} | 1,513        | 6,082  | 25,136       | 10             |
 | 19   | {% rauserpic Centrespiral %}  | 1,511        | 6,434  | 10,148       | 56             |
-| 20   | {% rauserpic CobaltAris %}    | 1,511        | 10,374 | 36,825       | 16             |
-| 21   | {% rauserpic Sienna %}        | 1,503        | 12,773 | 125,589      | 27             |
+| 20   | {% rauserpicalt elysiasys, CobaltAris %}    | 1,511        | 10,374 | 36,825       | 16             |
+| 21   | {% rauserpicalt Lindsey, Sienna %}        | 1,503        | 12,773 | 125,589      | 27             |
 | 22   | {% rauserpic AlDente %}       | 1,487        | 9,121  | 51,961       | 20             |
 | 23   | {% rauserpic Yxylele04 %}     | 1,477        | 9,690  | 138,531      | 19             |
 | 24   | {% rauserpic saybingryph %}   | 1,468        | 8,734  | 24,247       | 31             |
-| 25   | {% rauserpic valkyrov %}      | 1,456        | 9,822  | 30,693       | 29             |
+| 25   | {% rauserpicalt 8BitValky, valkyrov %}      | 1,456        | 9,822  | 30,693       | 29             |
 
 ## Top 25 Awarded Achievements <!-- 16 -->
 Check out which achievements were earned the most this month. Limit one achievement per game.
@@ -321,12 +321,12 @@ Check out which achievements created in 2026 were earned the most this month. Li
 | 14   | {% raachpic 643944, 737433, Fledgling Red Mage %}                | {% ragamepic 28321, 089385, Final Fantasy XI [Subset - Paragon of Red Mage Excellence] %}   | 376           |
 | 15   | {% raachpic 643916, 736024, Fledgling Monk %}                    | {% ragamepic 28414, 089387, Final Fantasy XI [Subset - Paragon of Monk Excellence] %}       | 350           |
 | 16   | {% raachpic 641289, 733575, Mr. Smile %}                         | {% ragamepic 45051, 163868, Ragnarok Online [Subset - Headgears] %}                         | 327           |
-| 17   | {% raachpic 640020, 730529, A Sage's Wisdom %}                   | {% ragamepic 45048, 163486, ~Homebrew~ Unown Message %}                                     | 307           |
+| 17   | {% raachpic 640020, 730529, A Sage's Wisdom %}                   | {% ragamepic 45048, 163486, <span class="tag"><span>Homebrew</span></span> Unown Message %}                                     | 307           |
 | 18   | {% raachpic 641221, 733507, Five Finger Discount %}              | {% ragamepic 45060, 163860, Ragnarok Online [Subset - Rogue] %}                             | 302           |
 | 19   | {% raachpic 595001, 675293, Fancy Feast %}                       | {% ragamepic 95, 129701, New Super Mario Bros. Wii %}                                       | 260           |
 | 20   | {% raachpic 646668, 738797, Out Before Dawn %}                   | {% ragamepic 45801, 167014, Ragnarok Online [Subset - Seasonal] %}                          | 248           |
 | 21   | {% raachpic 608212, 711466, Gallivanting in the Magma Chamber %} | {% ragamepic 236, 162576, Super Metroid %}                                                  | 235           |
-| 22   | {% raachpic 633779, 731871, One Thousand Palm Trees %}           | {% ragamepic 37828, 123992, ~Hack~ Hatsune Miku in Sonic 1 %}                               | 224           |
+| 22   | {% raachpic 633779, 731871, One Thousand Palm Trees %}           | {% ragamepic 37828, 123992, <span class="tag"><span>Hack</span></span> Hatsune Miku in Sonic 1 %}                               | 224           |
 | 23   | {% raachpic 608309, 441786, Crystal in the Sky %}                | {% ragamepic 28359, 088691, Final Fantasy XI: Chains of Promathia %}                        | 216           |
 | 24   | {% raachpic 644557, 735824, Cunning Cannoneer %}                 | {% ragamepic 9983, 142864, Super Mario 64 DS %}                                             | 206           |
 | 25   | {% raachpic 590803, 671887, Loadout Mistake %}                   | {% ragamepic 11071, 157877, Mario Kart Wii %}                                               | 201           |
@@ -393,7 +393,7 @@ Check out which developers created the most code notes this month.
     <div style='width:49%;display:inline-block;float:left'>
     <table><thead><tr><th>Rank</th><th>Developer</th><th>Notes</th></tr></thead><tbody>
         <tr><td>1</td><td>{% rauserpic DeeCee %}</td><td>1,823</td></tr>
-        <tr><td>2</td><td>{% rauserpic AlexGatao %}</td><td>1,069</td></tr>
+        <tr><td>2</td><td>{% rauserpicalt AlexHylian, AlexGatao %}</td><td>1,069</td></tr>
         <tr><td>3</td><td>{% rauserpic Spiquette %}</td><td>1,060</td></tr>
         <tr><td>4</td><td>{% rauserpic dizzydelta %}</td><td>795</td></tr>
         <tr><td>5</td><td>{% rauserpic Agnam %}</td><td>782</td></tr>
@@ -404,7 +404,7 @@ Check out which developers created the most code notes this month.
         <tr><td>6</td><td>{% rauserpic DionOf93 %}</td><td>571</td></tr>
         <tr><td>7</td><td>{% rauserpic Flifliperando %}</td><td>557</td></tr>
         <tr><td>8</td><td>{% rauserpic Layton %}</td><td>551</td></tr>
-        <tr><td>9</td><td>{% rauserpic apedbungus %}</td><td>516</td></tr>
+        <tr><td>9</td><td>{% rauserpicalt isabo, apedbungus %}</td><td>516</td></tr>
         <tr><td>10</td><td>{% rauserpic Goodbite %}</td><td>506</td></tr>
     </tbody></table>
     </div>
@@ -503,15 +503,15 @@ Check out which sets were mastered most this month.
 | Rank | Game                                                                          | Awards |
 | ---- | ----------------------------------------------------------------------------- | ------ |
 | 1    | {% ragamepic 45053, 163848, Poring Clicker (Standalone) %}                    | 507    |
-| 2    | {% ragamepic 45048, 163486, ~Homebrew~ Unown Message (Game Boy) %}            | 301    |
+| 2    | {% ragamepic 45048, 163486, <span class="tag"><span>Homebrew</span></span> Unown Message (Game Boy) %}            | 301    |
 | 3    | {% ragamepic 1627, 089844, Color a Dinosaur (NES/Famicom) %}                  | 180    |
 | 4    | {% ragamepic 4882, 026433, Wario Blast: Featuring Bomberman! (Game Boy) %}    | 157    |
 | 5    | {% ragamepic 22457, 107675, Animal Crossing Clock (Nintendo DSi) %}           | 133    |
 | 6    | {% ragamepic 10434, 081157, Crash Bandicoot (PlayStation) %}                  | 129    |
-| 7    | {% ragamepic 45085, 164626, ~Homebrew~ Find 87 (SNES/Super Famicom) %}        | 123    |
+| 7    | {% ragamepic 45085, 164626, <span class="tag"><span>Homebrew</span></span> Find 87 (SNES/Super Famicom) %}        | 123    |
 | 8    | {% ragamepic 515, 105044, Pokémon FireRed Version (Game Boy Advance) %}       | 119    |
-| 9    | {% ragamepic 33741, 114753, ~Homebrew~ Nyan Cat's Star Dodge (Nintendo DS) %} | 113    |
-| 10   | {% ragamepic 13393, 109375, ~Homebrew~ Cookie Clicker (NES/Famicom) %}        | 111    |
+| 9    | {% ragamepic 33741, 114753, <span class="tag"><span>Homebrew</span></span> Nyan Cat's Star Dodge (Nintendo DS) %} | 113    |
+| 10   | {% ragamepic 13393, 109375, <span class="tag"><span>Homebrew</span></span> Cookie Clicker (NES/Famicom) %}        | 111    |
 
 # Beaten Awards
 
@@ -589,7 +589,7 @@ Check out the users with the most beaten awards this month.
 | Rank | User                          | Awards |
 | ---- | ----------------------------- | ------ |
 | 1    | {% rauserpic summersfade %}   | 145    |
-| 2    | {% rauserpic wanda7thlevel %} | 114    |
+| 2    | {% rauserpicalt BeelzeBryce, wanda7thlevel %} | 114    |
 | 3    | {% rauserpic EmreOyunda %}    | 112    |
 | 4    | {% rauserpic mrmaxx69 %}      | 110    |
 | 5    | {% rauserpic TrandyNerd %}    | 102    |
@@ -605,7 +605,7 @@ Check out which sets were beaten most this month.
 | Rank | Game                                                                            | Awards |
 | ---- | ------------------------------------------------------------------------------- | ------ |
 | 1    | {% ragamepic 45053, 163848, Poring Clicker (Standalone) %}                      | 1,340  |
-| 2    | {% ragamepic 45048, 163486, ~Homebrew~ Unown Message (Game Boy) %}              | 301    |
+| 2    | {% ragamepic 45048, 163486, <span class="tag"><span>Homebrew</span></span> Unown Message (Game Boy) %}              | 301    |
 | 3    | {% ragamepic 11240, 085764, Castlevania: Symphony of the Night (PlayStation) %} | 278    |
 | 4    | {% ragamepic 534, 093574, Metroid: Zero Mission (Game Boy Advance) %}           | 233    |
 | 5    | {% ragamepic 228, 126558, Super Mario World (SNES/Super Famicom) %}             | 231    |
@@ -738,7 +738,7 @@ Check out which developers created the most leaderboards this month.
 <div>
     <div style='width:49%;display:inline-block;float:left'>
     <table><thead><tr><th>Rank</th><th>Developer</th><th>Leaderboards</th></tr></thead><tbody>
-        <tr><td>1</td><td>{% rauserpic Player1041 %}</td><td>412</td></tr>
+        <tr><td>1</td><td>{% rauserpicalt PS2Hagrid, Player1041 %}</td><td>412</td></tr>
         <tr><td>2</td><td>{% rauserpic Layton %}</td><td>202</td></tr>
         <tr><td>3</td><td>{% rauserpic carlosrhv %}</td><td>131</td></tr>
         <tr><td>4</td><td>{% rauserpic suspect15 %}</td><td>121</td></tr>
@@ -828,9 +828,9 @@ Check out which developer cleared the most tickets this month. This does not inc
 | 2    | {% rauserpic ChaoticAdventure %} | 17              |
 | 3    | {% rauserpic JustLilith %}       | 17              |
 | 4    | {% rauserpic KiwiTaco %}         | 14              |
-| 5    | {% rauserpic SrLeo12 %}          | 12              |
+| 5    | {% rauserpicalt Cnat, SrLeo12 %}          | 12              |
 | 6    | {% rauserpic ZintheDestroyr %}   | 12              |
-| 7    | {% rauserpic malhas1000 %}       | 11              |
+| 7    | {% rauserpicalt OpheliaEnigma, malhas1000 %}       | 11              |
 | 8    | {% rauserpic Whithbrin %}        | 10              |
 | 9    | {% rauserpic Siallus %}          | 9               |
 | 10   | {% rauserpic JoyfulFireball %}   | 9               |

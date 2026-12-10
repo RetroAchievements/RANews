@@ -45,7 +45,7 @@ toc_float: false
 <div class="section-link">
     <a href="./set-of-the-month.html">
         <div class="section-content">
-            <h1 id="set-of-the-month">Set of the Month---</h1>
+            <h1 id="set-of-the-month">Set of the Month</h1>
             <p>Each month, we invite the RetroAchievements community to vote for their favorite set, subset, and revision from the previous month. We gather the votes and share the results in this Set of the Month section. This is a great way to discover new sets that you may have missed and to celebrate the hard work and creativity of our dedicated set developers.</p>
         </div>
     </a>
@@ -69,7 +69,7 @@ toc_float: false
 <div class="section-link">
     <a href="./current-events.html">
         <div class="section-content">
-            <h1 id="current-events">Current Events---</h1>
+            <h1 id="current-events">Current Events</h1>
             <p>The RetroAchievements community is always buzzing with events and competitions, and our ongoing Current Events section is the perfect place to keep track of everything. From weekly leaderboard grinds to yearly community-wide challenges, this section will keep you in the loop on all the exciting events within our community. Stay tuned for updates on upcoming events, results from past events, and more!</p>
         </div>
     </a>
@@ -77,7 +77,7 @@ toc_float: false
 <div class="section-link">
     <a href="./community-news.html">
         <div class="section-content">
-            <h1 id="community-news">Community News---</h1>
+            <h1 id="community-news">Community News</h1>
             <p>Stay up-to-date with the latest news in the RetroAchievements community with our Community News section. We cover everything from web and emulator updates to team updates and other noteworthy events. Don't miss out on any important news and check out this section to stay in the know.</p>
         </div>
     </a>
@@ -93,7 +93,7 @@ toc_float: false
 <div class="section-link">
     <a href="./play-this-set.html">
         <div class="section-content">
-            <h1 id="play-this-set">Play This Set---</h1>
+            <h1 id="play-this-set">Play This Set</h1>
             <p>Looking for some great game recommendations? Play This Set features writeups submitted by the community about existing sets and why you should give them a try. Whether you're looking to discover a new favorite or just need a reason to play something new, these writeups are sure to provide plenty of inspiration. So dive in, and get ready to take on a new set!</p>
         </div>
     </a>
@@ -101,7 +101,7 @@ toc_float: false
 <div class="section-link">
     <a href="./wish-this-set.html">
         <div class="section-content">
-            <h1 id="wish-this-set">Wish This Set---</h1>
+            <h1 id="wish-this-set">Wish This Set</h1>
             <p>In this section, users share their thoughts on which games they would love to see have sets created for. Whether it's a beloved classic or an underrated gem, we want to hear about it. If you are a developer looking for a new set to work on, then look no further than right here.</p>
         </div>
     </a>
@@ -149,7 +149,7 @@ toc_float: false
 <div class="section-link">
     <a href="./top-players.html">
         <div class="section-content">
-            <h1 id="top-players">Top Players---</h1>
+            <h1 id="top-players">Top Players</h1>
             <p>Wondering who the top players on RetroAchievements are, and how they've been performing over the past month? In this section we take a deep dive into the top 300 players on the site, analyzing their progress and point totals over the past month. From the rise of new challengers to the continued dominance of top players, this section gives you a comprehensive overview of the RetroAchievements points leaderboard.</p>
         </div>
     </a>
@@ -157,7 +157,7 @@ toc_float: false
 <div class="section-link">
     <a href="./ranniversaries.html">
         <div class="section-content">
-            <h1 id="ranniversaries">RAnniversaries---</h1>
+            <h1 id="ranniversaries">RAnniversaries</h1>
             <p>Joining RetroAchievements is a major milestone for gamers and achievement developers, and we love celebrating those anniversaries. In this section, we'll recognize the achievements of our dedicated members by highlighting their years of service to the site. From new members to veterans, we'll showcase everyone who's reached a new anniversary milestone. Join us in celebrating our amazing community, and the hard work and dedication that makes RetroAchievements the best achievement hunting community out there.</p>
         </div>
     </a>
@@ -165,7 +165,7 @@ toc_float: false
 <div class="section-link">
     <a href="./top-masteries.html">
         <div class="section-content">
-            <h1 id="top-masteries">Top Masteries---</h1>
+            <h1 id="top-masteries">Top Masteries</h1>
             <p>Mastering achievement sets is no easy feat, but some RetroAchievements players have proven themselves to be true champions. In this section, we celebrate the top achievers on each console by highlighting the players with the most Mastery Awards. These awards are a testament to their dedication, skill, and determination. Check out these incredible achievements and see how you rank up against some of the best players on RetroAchievements!</p>
         </div>
     </a>
@@ -189,8 +189,8 @@ toc_float: false
 <div class="section-link">
     <a href="./spot-the-difference.html">
         <div class="section-content">
-            <h1 id="spot-the-difference">Spot The Difference---</h1>
-            <p>In this section, we challenge readers to put their observation skills to the test with a Spot the Difference game created by SporyTike for the game Angry Birds. There are 10 differences to find, and readers who spot them all will be featured in the next issue. So sharpen your eyes and get ready for some fun!</p>
+            <h1 id="spot-the-difference">Spot The Difference</h1>
+            <p>In this section, we challenge readers to put their observation skills to the test with a Spot the Difference game created by SporyTike for the game LEGO Indiana Jones 2: The Adventure Continues. There are 10 differences to find, and readers who spot them all will be featured in the next issue. So sharpen your eyes and get ready for some fun!</p>
         </div>
     </a>
 </div>
@@ -205,13 +205,86 @@ toc_float: false
 </div>
 <div class="section-link">
     <div class="section-content">
-        <h1 id="acknowledgments">Acknowledgments---</h1>
+        <h1 id="acknowledgments">Acknowledgments</h1>
         <p>The RANews project wouldn't be possible without the contributions of many passionate community members. Special thanks to the members who made this issue possible.</p>
         <table><tbody>
             <tr>
-                <td>{% rauserpic ABCDEFGHI %}</td>
                 <td>{% rauserpicalt AmirGaris, Amir96lx %}</td>
                 <td>{% rauserpic Bendyhuman %}</td>
+                <td>{% rauserpic Brandovsky %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpic Carca %}</td>
+                <td>{% rauserpic ChameleonGaming %}</td>
+                <td>{% rauserpic crrool %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpic DevCompliance %}</td>
+                <td>{% rauserpic Digifiend %}</td>
+                <td>{% rauserpic dumbFKNidiot %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpic Dyhalto %}</td>
+                <td>{% rauserpic Ezezin %}</td>
+                <td>{% rauserpic Frenchy70 %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpic gamer097 %}</td>
+                <td>{% rauserpic gamerforlifeforever %}</td>
+                <td>{% rauserpic Hotscrock %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpic ImStef %}</td>
+                <td>{% rauserpic jhonen124 %}</td>
+                <td>{% rauserpicalt kaltfront, stahlfrau %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpic lagoooona %}</td>
+                <td>{% rauserpic MenacingMecha %}</td>
+                <td>{% rauserpic MrOwnership %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpic Nepiki %}</td>
+                <td>{% rauserpicalt agoodduck, Nevermond12 %}</td>
+                <td>{% rauserpic Nezperdian %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpic Nydaxn %}</td>
+                <td>{% rauserpicalt Leodis, Obliv %}</td>
+                <td>{% rauserpic pinguupinguu %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpicalt PS2Hagrid, Player1041 %}</td>
+                <td>{% rauserpic PsyXchO %}</td>
+                <td>{% rauserpicalt Pusheen, MasterPusheen %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpic QATeam %}</td>
+                <td>{% rauserpic RANews %}</td>
+                <td>{% rauserpic Raykusen %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpic RetroGameMaster %}</td>
+                <td>{% rauserpic ryuzakix %}</td>
+                <td>{% rauserpic Sines %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpicalt SnowPin, Snow %}</td>
+                <td>{% rauserpic SporyTike %}</td>
+                <td>{% rauserpic StingX2 %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpicalt tele, televandalist %}</td>
+                <td>{% rauserpic TimeCrush %}</td>
+                <td>{% rauserpic vikdarkbomb %}</td>
+            </tr>
+            <tr>
+                <td>{% rauserpic wallmasterz %}</td>
+                <td>{% rauserpic WanderingHeiho %}</td>
+                <td>{% rauserpic whysobald %}</td>
+            </tr>
+            <tr>
+                <td colspan="3">{% rauserpic Xymjak %}</td>
             </tr>
         </tbody></table>
     </div>

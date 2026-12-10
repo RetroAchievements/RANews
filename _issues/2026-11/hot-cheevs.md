@@ -14,7 +14,7 @@ toc: true
 
 | Game                                                                      | Author                          | Genre |
 | ------------------------------------------------------------------------- | ------------------------------- | ----- |
-| {% ragamepic 45167, 164996, ~Hack~ ~Demo~ Sonic 4: Cybernetic Outbreak %} | {% rauser MiguelsoaresGames2 %} | -     |
+| {% ragamepic 45167, 164996, <span class="tag"><span>Hack</span></span> <span class="tag"><span>Demo</span></span> Sonic 4: Cybernetic Outbreak %} | {% rauser MiguelsoaresGames2 %} | -     |
 
 <a href="#toc">:top:</a>
 
@@ -38,7 +38,7 @@ toc: true
 | {% ragamepic 15080, 159066, Gravitar %}                             | {% rauser strawmoon %}   | Shoot 'em Up                 |
 | {% ragamepic 13598, 104600, Legend of Success Joe %}                | {% rauser MendinoBR %}   | Beat 'em Up, Sports - Boxing |
 | {% ragamepic 15674, 151006, Mystic Warriors: Wrath of the Ninjas %} | {% rauser boutiz %}      | Run & Gun                    |
-| {% ragamepic 45795, 166546, ~Hack~ Donkey Kong Bowser's Takeover %} | {% rauser PaulGoesDEV %} | -                            |
+| {% ragamepic 45795, 166546, <span class="tag"><span>Hack</span></span> Donkey Kong Bowser's Takeover %} | {% rauser PaulGoesDEV %} | -                            |
 
 <a href="#toc">:top:</a>
 
@@ -154,10 +154,10 @@ toc: true
 | {% ragamepic 38446, 171559, Wrecking Crew %}                                            | {% rauser Prims %}              | Puzzle Platforming             |
 | {% ragamepic 2112, 079862, Youkai Yashiki %}                                            | {% rauser ASolidSnack %}        | 2D Platforming                 |
 | {% ragamepic 39031, 159801, Yuu Maze %}                                                 | {% rauser KiwiTaco %}           | Maze Chase                     |
-| {% ragamepic 46262, 167822, ~Homebrew~ NESert Golfing %}                                | {% rauser TheScarletDevil %}    | Roguelike, Sports - Golf       |
-| {% ragamepic 39033, 166952, ~Prototype~ Balloon Fight %}                                | {% rauser Sutarion %}           | 2D Platforming                 |
-| {% ragamepic 27580, 162630, ~Unlicensed~ Bodycon Quest I: Abakareshi Musumetachi %}     | {% rauser Gudra %}              | Action RPG                     |
-| {% ragamepic 43566, 169388, ~Unlicensed~ Emi-chan no Moero Yakyuuken! %}                | {% rauser TheScarletDevil %}    | Strategy                       |
+| {% ragamepic 46262, 167822, <span class="tag"><span>Homebrew</span></span> NESert Golfing %}                                | {% rauser TheScarletDevil %}    | Roguelike, Sports - Golf       |
+| {% ragamepic 39033, 166952, <span class="tag"><span>Prototype</span></span> Balloon Fight %}                                | {% rauser Sutarion %}           | 2D Platforming                 |
+| {% ragamepic 27580, 162630, <span class="tag"><span>Unlicensed</span></span> Bodycon Quest I: Abakareshi Musumetachi %}     | {% rauser Gudra %}              | Action RPG                     |
+| {% ragamepic 43566, 169388, <span class="tag"><span>Unlicensed</span></span> Emi-chan no Moero Yakyuuken! %}                | {% rauser TheScarletDevil %}    | Strategy                       |
 
 <a href="#toc">:top:</a>
 
@@ -172,13 +172,13 @@ toc: true
 | {% ragamepic 7689, 130193, Initial D Gaiden %}                                | {% rauser P3RFECT %}     | Arcade Racing                      |
 | {% ragamepic 4746, 165011, Mr. Do! %}                                         | {% rauser adrianusk %}   | Maze Chase                         |
 | {% ragamepic 2574, 101975, Terminator 2: Judgment Day %}                      | {% rauser adrianusk %}   | Action                             |
-| {% ragamepic 45174, 165189, ~Homebrew~ Mortal Coil %}                         | {% rauser adrianusk %}   | Puzzle                             |
-| {% ragamepic 45048, 163486, ~Homebrew~ Unown Message %}                       | {% rauser Verros %}      | Psychological Horror, Visual Novel |
-| {% ragamepic 45319, 166052, ~Homebrew~ Word-O %}                              | {% rauser authorblues %} | Word Puzzle                        |
-| {% ragamepic 33385, 163949, ~Homebrew~ Yurivania 0: Soul Night Prelude %}     | {% rauser kiichan %}     | -                                  |
-| {% ragamepic 33386, 164166, ~Homebrew~ Yurivania 1: Uhaul of the Night %}     | {% rauser kiichan %}     | -                                  |
-| {% ragamepic 45078, 164238, ~Homebrew~ Yurivania 2: Josette's Quest %}        | {% rauser kiichan %}     | -                                  |
-| {% ragamepic 45082, 165310, ~Homebrew~ Yurivania 3: Circle of the Polycule %} | {% rauser kiichan %}     | -                                  |
+| {% ragamepic 45174, 165189, <span class="tag"><span>Homebrew</span></span> Mortal Coil %}                         | {% rauser adrianusk %}   | Puzzle                             |
+| {% ragamepic 45048, 163486, <span class="tag"><span>Homebrew</span></span> Unown Message %}                       | {% rauser Verros %}      | Psychological Horror, Visual Novel |
+| {% ragamepic 45319, 166052, <span class="tag"><span>Homebrew</span></span> Word-O %}                              | {% rauser authorblues %} | Word Puzzle                        |
+| {% ragamepic 33385, 163949, <span class="tag"><span>Homebrew</span></span> Yurivania 0: Soul Night Prelude %}     | {% rauser kiichan %}     | -                                  |
+| {% ragamepic 33386, 164166, <span class="tag"><span>Homebrew</span></span> Yurivania 1: Uhaul of the Night %}     | {% rauser kiichan %}     | -                                  |
+| {% ragamepic 45078, 164238, <span class="tag"><span>Homebrew</span></span> Yurivania 2: Josette's Quest %}        | {% rauser kiichan %}     | -                                  |
+| {% ragamepic 45082, 165310, <span class="tag"><span>Homebrew</span></span> Yurivania 3: Circle of the Polycule %} | {% rauser kiichan %}     | -                                  |
 
 <a href="#toc">:top:</a>
 
@@ -195,7 +195,7 @@ toc: true
 | {% ragamepic 778, 080695, Mega Man Battle Network 5: Team Colonel %}                           | {% rauser yellowtail %}      | Action RPG                 |
 | {% ragamepic 5260, 162718, Monster Force %}                                                    | {% rauser adrianusk %}       | Action                     |
 | {% ragamepic 9098, 106582, Ty the Tasmanian Tiger 2: Bush Rescue %}                            | {% rauser jhonen124 %}       | 2D Platforming             |
-| {% ragamepic 31918, 164953, ~Homebrew~ Ring Dash GBA %}                                        | {% rauser Julysse %}         | Action, Maze Chase         |
+| {% ragamepic 31918, 164953, <span class="tag"><span>Homebrew</span></span> Ring Dash GBA %}                                        | {% rauser Julysse %}         | Action, Maze Chase         |
 
 <a href="#toc">:top:</a>
 
@@ -206,10 +206,10 @@ toc: true
 | Game                                                                     | Author                                       | Genre                |
 | ------------------------------------------------------------------------ | -------------------------------------------- | -------------------- |
 | {% ragamepic 41277, 160831, Dragon Quest Monsters 2: Tara's Adventure %} | {% rauser Gudra %}                           | Turn-Based RPG       |
-| {% ragamepic 45169, 165096, ~Hack~ Pokémon Lost Silver %}                | {% rauser AxlHenriquez %}                    | Turn-Based RPG       |
-| {% ragamepic 37962, 165463, ~Homebrew~ Blob Dash %}                      | {% rauser blobdash %}                        | Endless Runner       |
-| {% ragamepic 34054, 161141, ~Homebrew~ Kero Kero Cowboy %}               | {% rauser Layton %} {% rauser authorblues %} | 2D Platforming       |
-| {% ragamepic 45231, 165508, ~Homebrew~ Twin Peaks: Meanwhile %}          | {% rauser TheScarletDevil %}                 | Psychological Horror |
+| {% ragamepic 45169, 165096, <span class="tag"><span>Hack</span></span> Pokémon Lost Silver %}                | {% rauser AxlHenriquez %}                    | Turn-Based RPG       |
+| {% ragamepic 37962, 165463, <span class="tag"><span>Homebrew</span></span> Blob Dash %}                      | {% rauser blobdash %}                        | Endless Runner       |
+| {% ragamepic 34054, 161141, <span class="tag"><span>Homebrew</span></span> Kero Kero Cowboy %}               | {% rauser Layton %} {% rauser authorblues %} | 2D Platforming       |
+| {% ragamepic 45231, 165508, <span class="tag"><span>Homebrew</span></span> Twin Peaks: Meanwhile %}          | {% rauser TheScarletDevil %}                 | Psychological Horror |
 
 <a href="#toc">:top:</a>
 
@@ -223,8 +223,8 @@ toc: true
 | {% ragamepic 30224, 117628, Harry Potter and the Sorcerer's Stone %}                                         | {% rauser Mendil %}      | Action-Adventure    |
 | {% ragamepic 30315, 167645, NBA Street %}                                                                    | {% rauser Goodbite %}    | Sports - Basketball |
 | {% ragamepic 45073, 165159, Paper Mario: The Thousand-Year Door [Subset - Pre-Hooktail Pit of 100 Trials] %} | {% rauser Pie345 %}      | -                   |
-| {% ragamepic 42494, 160417, ~Hack~ Super Monkey Ball Jr. Remake %}                                           | {% rauser PS2Hagrid %}   | 3D Platforming      |
-| {% ragamepic 46143, 167284, ~Hack~ Super Monkey Ball: Fright Night %}                                        | {% rauser PS2Hagrid %}   | 3D Platforming      |
+| {% ragamepic 42494, 160417, <span class="tag"><span>Hack</span></span> Super Monkey Ball Jr. Remake %}                                           | {% rauser PS2Hagrid %}   | 3D Platforming      |
+| {% ragamepic 46143, 167284, <span class="tag"><span>Hack</span></span> Super Monkey Ball: Fright Night %}                                        | {% rauser PS2Hagrid %}   | 3D Platforming      |
 
 <a href="#toc">:top:</a>
 
@@ -236,8 +236,8 @@ toc: true
 | --------------------------------------------------------------------------- | ---------------------------- | -------------------------- |
 | {% ragamepic 4284, 169217, Goofy's Hysterical History Tour %}               | {% rauser Vofel %}           | 2D Platforming             |
 | {% ragamepic 4354, 025654, Menacer 6-Game Cartridge %}                      | {% rauser RyCuLe %}          | Gallery Shooter, Minigames |
-| {% ragamepic 37828, 123992, ~Hack~ Hatsune Miku in Sonic 1 %}               | {% rauser TheScarletDevil %} | 2D Platforming             |
-| {% ragamepic 37813, 152418, ~Hack~ Untitled Short Anniversary Sonic Hack %} | {% rauser ZSADfghjk %}       | 2D Platforming             |
+| {% ragamepic 37828, 123992, <span class="tag"><span>Hack</span></span> Hatsune Miku in Sonic 1 %}               | {% rauser TheScarletDevil %} | 2D Platforming             |
+| {% ragamepic 37813, 152418, <span class="tag"><span>Hack</span></span> Untitled Short Anniversary Sonic Hack %} | {% rauser ZSADfghjk %}       | 2D Platforming             |
 
 <a href="#toc">:top:</a>
 
@@ -257,7 +257,7 @@ toc: true
 
 | Game                                            | Author               | Genre          |
 | ----------------------------------------------- | -------------------- | -------------- |
-| {% ragamepic 22502, 166436, ~Homebrew~ Sonyc %} | {% rauser Julysse %} | 2D Platforming |
+| {% ragamepic 22502, 166436, <span class="tag"><span>Homebrew</span></span> Sonyc %} | {% rauser Julysse %} | 2D Platforming |
 
 <a href="#toc">:top:</a>
 
@@ -280,9 +280,9 @@ toc: true
 | {% ragamepic 1563, 165370, Baseball Stars %}                | {% rauser WheelsAndWhirls %} | Sports - Baseball  | Softball |
 | {% ragamepic 4783, 159011, Championship Lode Runner %}      | {% rauser Julysse %}         | Puzzle Platforming |
 | {% ragamepic 1534, 126567, The Adventures of Rad Gravity %} | {% rauser drunkatgt %}       | 2D Platforming     |
-| {% ragamepic 17030, 139005, ~Hack~ Super Mario Bros. 6 %}   | {% rauser LilCutieSophia %}  | 2D Platforming     |
-| {% ragamepic 5839, 050628, ~Homebrew~ Hyperbeatz %}         | {% rauser Distort8936 %}     | Rhythm             |
-| {% ragamepic 34512, 117654, ~Homebrew~ MANTLE %}            | {% rauser Blueby %}          | Action-Adventure   |
+| {% ragamepic 17030, 139005, <span class="tag"><span>Hack</span></span> Super Mario Bros. 6 %}   | {% rauser LilCutieSophia %}  | 2D Platforming     |
+| {% ragamepic 5839, 050628, <span class="tag"><span>Homebrew</span></span> Hyperbeatz %}         | {% rauser Distort8936 %}     | Rhythm             |
+| {% ragamepic 34512, 117654, <span class="tag"><span>Homebrew</span></span> MANTLE %}            | {% rauser Blueby %}          | Action-Adventure   |
 
 <a href="#toc">:top:</a>
 
@@ -303,9 +303,9 @@ toc: true
 | Game                                                                        | Author                      | Genre                          |
 | --------------------------------------------------------------------------- | --------------------------- | ------------------------------ |
 | {% ragamepic 25403, 150554, Power Rangers: Lightspeed Rescue %}             | {% rauser Saque %}          | Action                         |
-| {% ragamepic 25996, 154690, ~Hack~ Motos Factory %}                         | {% rauser LilCutieSophia %} | 3D Platforming, Collect-a-thon |
-| {% ragamepic 36940, 163973, ~Hack~ The Legend of Zelda: New Master Quest %} | {% rauser AlexHylian %}     | Action-Adventure               |
-| {% ragamepic 27400, 166541, ~Hack~ The Legend of Zelda: Zelda Revival %}    | {% rauser AlexHylian %}     | Action-Adventure               |
+| {% ragamepic 25996, 154690, <span class="tag"><span>Hack</span></span> Motos Factory %}                         | {% rauser LilCutieSophia %} | 3D Platforming, Collect-a-thon |
+| {% ragamepic 36940, 163973, <span class="tag"><span>Hack</span></span> The Legend of Zelda: New Master Quest %} | {% rauser AlexHylian %}     | Action-Adventure               |
+| {% ragamepic 27400, 166541, <span class="tag"><span>Hack</span></span> The Legend of Zelda: Zelda Revival %}    | {% rauser AlexHylian %}     | Action-Adventure               |
 
 <a href="#toc">:top:</a>
 
@@ -322,7 +322,7 @@ toc: true
 | {% ragamepic 9969, 118845, Moon %}                                  | {% rauser blobdash %}       | First-Person Shooter                 |
 | {% ragamepic 17456, 114305, Purr Pals %}                            | {% rauser Meatbro %}        | Pet Simulation                       |
 | {% ragamepic 18411, 072079, Wizards of Waverly Place: Spellbound %} | {% rauser pengboy08 %}      | Action-Adventure                     |
-| {% ragamepic 33741, 114753, ~Homebrew~ Nyan Cat's Star Dodge %}     | {% rauser LilCutieSophia %} | Arcade                               |
+| {% ragamepic 33741, 114753, <span class="tag"><span>Homebrew</span></span> Nyan Cat's Star Dodge %}     | {% rauser LilCutieSophia %} | Arcade                               |
 
 <a href="#toc">:top:</a>
 
@@ -352,8 +352,8 @@ toc: true
 | {% ragamepic 28270, 100169, Spectral Tower %}                               | {% rauser lizstar %}     | Dungeon Crawl         |
 | {% ragamepic 22727, 163526, The Italian Job %}                              | {% rauser AshMetalRaf %} | -                     |
 | {% ragamepic 16669, 134668, Tigger's Honey Hunt %}                          | {% rauser TheXIIIthX %}  | 2D Platforming        |
-| {% ragamepic 41185, 164255, ~Hack~ CTR 30th Anniversary Custom Adventure %} | {% rauser BEXUS %}       | -                     |
-| {% ragamepic 41175, 165978, ~Hack~ CTR: Lolo Racing GP 2, and Pancho %}     | {% rauser BEXUS %}       | Kart Racing           |
+| {% ragamepic 41185, 164255, <span class="tag"><span>Hack</span></span> CTR 30th Anniversary Custom Adventure %} | {% rauser BEXUS %}       | -                     |
+| {% ragamepic 41175, 165978, <span class="tag"><span>Hack</span></span> CTR: Lolo Racing GP 2, and Pancho %}     | {% rauser BEXUS %}       | Kart Racing           |
 
 <a href="#toc">:top:</a>
 
@@ -370,8 +370,8 @@ toc: true
 | {% ragamepic 20791, 167285, Samurai Warriors 2: Xtreme Legends %}                                 | {% rauser suspect15 %}       | Hack & Slash                               |
 | {% ragamepic 38257, 162139, SingStar Pop [Subset - Regional Exclusives] %}                        | {% rauser Biendeo %}         | -                                          |
 | {% ragamepic 38256, 127363, SingStar Pop %}                                                       | {% rauser Biendeo %}         | -                                          |
-| {% ragamepic 44529, 164856, ~Hack~ Resident Evil 4: Ashley Redemption %}                          | {% rauser AlexHylian %}      | Survival Horror                            |
-| {% ragamepic 45256, 166133, ~Hack~ Resident Evil 4: The True Face of Hell %}                      | {% rauser AlexHylian %}      | Survival Horror                            |
+| {% ragamepic 44529, 164856, <span class="tag"><span>Hack</span></span> Resident Evil 4: Ashley Redemption %}                          | {% rauser AlexHylian %}      | Survival Horror                            |
+| {% ragamepic 45256, 166133, <span class="tag"><span>Hack</span></span> Resident Evil 4: The True Face of Hell %}                      | {% rauser AlexHylian %}      | Survival Horror                            |
 
 <a href="#toc">:top:</a>
 
@@ -402,12 +402,12 @@ toc: true
 | {% ragamepic 5871, 050183, Return of Double Dragon %}                          | {% rauser Kortiki %}         | Beat 'em Up     |
 | {% ragamepic 45175, 165228, Super Punch-Out!! [Subset - TAS Ties] %}           | {% rauser PS2Hagrid %}       | Sports - Boxing |
 | {% ragamepic 39604, 166402, Tecmo Secret of the Stars [Subset - Item Drops] %} | {% rauser Landy %}           | -               |
-| {% ragamepic 45166, 164844, ~Hack~ Ambivalence %}                              | {% rauser Meatbro %}         | 2D Platforming  |
-| {% ragamepic 43627, 160694, ~Hack~ Donkey Kong Country: Forbidden Fruit %}     | {% rauser TheScarletDevil %} | 2D Platforming  |
-| {% ragamepic 41206, 163738, ~Hack~ Final Fantasy VI: T-IC %}                   | {% rauser solidification %}  | Turn-Based RPG  |
-| {% ragamepic 2920, 168013, ~Hack~ Mario vs. SONIC.EXE %}                       | {% rauser Sniwott %}         | 2D Platforming  |
-| {% ragamepic 20066, 161112, ~Hack~ Super Mario /v/orld %}                      | {% rauser Minish %}          | 2D Platforming  |
-| {% ragamepic 45085, 164626, ~Homebrew~ Find 87 %}                              | {% rauser PS2Hagrid %}       | Puzzle          |
+| {% ragamepic 45166, 164844, <span class="tag"><span>Hack</span></span> Ambivalence %}                              | {% rauser Meatbro %}         | 2D Platforming  |
+| {% ragamepic 43627, 160694, <span class="tag"><span>Hack</span></span> Donkey Kong Country: Forbidden Fruit %}     | {% rauser TheScarletDevil %} | 2D Platforming  |
+| {% ragamepic 41206, 163738, <span class="tag"><span>Hack</span></span> Final Fantasy VI: T-IC %}                   | {% rauser solidification %}  | Turn-Based RPG  |
+| {% ragamepic 2920, 168013, <span class="tag"><span>Hack</span></span> Mario vs. SONIC.EXE %}                       | {% rauser Sniwott %}         | 2D Platforming  |
+| {% ragamepic 20066, 161112, <span class="tag"><span>Hack</span></span> Super Mario /v/orld %}                      | {% rauser Minish %}          | 2D Platforming  |
+| {% ragamepic 45085, 164626, <span class="tag"><span>Homebrew</span></span> Find 87 %}                              | {% rauser PS2Hagrid %}       | Puzzle          |
 
 <a href="#toc">:top:</a>
 

@@ -67,7 +67,7 @@ toc: true
 | Game                                                                              | Icon By                   | Icon Before                                                                        |
 | --------------------------------------------------------------------------------- | ------------------------- | ---------------------------------------------------------------------------------- |
 | {% ragamepic 708, 164955, Kirby's Pinball Land %}                                 | {% rauser Flakekirby27 %} | <img class="gameicon" src="https://media.retroachievements.org/Images/109393.png"> |
-| {% ragamepic 41261, 167647, ~Homebrew~ Unfair Flips: Unofficial Pocket Edition %} | {% rauser Verros %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/153056.png"> |
+| {% ragamepic 41261, 167647, <span class="tag"><span>Homebrew</span></span> Unfair Flips: Unofficial Pocket Edition %} | {% rauser Verros %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/153056.png"> |
 
 <a href="#toc">:top:</a>
 
@@ -89,9 +89,9 @@ toc: true
 | {% ragamepic 2589, 167491, Summon Night: Swordcraft Story 2 %}                  | {% rauser Akirazord %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/122120.png"> |
 | {% ragamepic 2588, 167330, Summon Night: Swordcraft Story %}                    | {% rauser Akirazord %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/121536.png"> |
 | {% ragamepic 14087, 165980, The Lion King 1½ %}                                 | {% rauser AppleAndo %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/130111.png"> |
-| {% ragamepic 29874, 166921, ~Demo~ WarioWare, Inc.: Trial Version %}            | {% rauser ChiiniiTheComet %} | <img class="gameicon" src="https://media.retroachievements.org/Images/098061.png"> |
-| {% ragamepic 9045, 167329, ~Hack~ Pokémon Edicion Naranja %}                    | {% rauser ChiiniiTheComet %} | <img class="gameicon" src="https://media.retroachievements.org/Images/029836.png"> |
-| {% ragamepic 31918, 164953, ~Homebrew~ Ring Dash GBA %}                         | {% rauser SegaDZTVEJam %}    | <img class="gameicon" src="https://media.retroachievements.org/Images/163704.png"> |
+| {% ragamepic 29874, 166921, <span class="tag"><span>Demo</span></span> WarioWare, Inc.: Trial Version %}            | {% rauser ChiiniiTheComet %} | <img class="gameicon" src="https://media.retroachievements.org/Images/098061.png"> |
+| {% ragamepic 9045, 167329, <span class="tag"><span>Hack</span></span> Pokémon Edicion Naranja %}                    | {% rauser ChiiniiTheComet %} | <img class="gameicon" src="https://media.retroachievements.org/Images/029836.png"> |
+| {% ragamepic 31918, 164953, <span class="tag"><span>Homebrew</span></span> Ring Dash GBA %}                         | {% rauser SegaDZTVEJam %}    | <img class="gameicon" src="https://media.retroachievements.org/Images/163704.png"> |
 
 <a href="#toc">:top:</a>
 
@@ -103,7 +103,7 @@ toc: true
 | --------------------------------------------------------- | ---------------------------- | ---------------------------------------------------------------------------------- |
 | {% ragamepic 13053, 165193, Monopoly %}                   | {% rauser ChiiniiTheComet %} | <img class="gameicon" src="https://media.retroachievements.org/Images/060627.png"> |
 | {% ragamepic 4933, 168491, Shadowgate Classic %}          | {% rauser Frenchy70 %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/064429.png"> |
-| {% ragamepic 28141, 166556, ~Homebrew~ Frasier Fantasy %} | {% rauser dyreschlock %}     | <img class="gameicon" src="https://media.retroachievements.org/Images/124453.png"> |
+| {% ragamepic 28141, 166556, <span class="tag"><span>Homebrew</span></span> Frasier Fantasy %} | {% rauser dyreschlock %}     | <img class="gameicon" src="https://media.retroachievements.org/Images/124453.png"> |
 
 <a href="#toc">:top:</a>
 
@@ -137,7 +137,7 @@ toc: true
 | {% ragamepic 23, 163716, Chakan: The Forever Man %}                 | {% rauser berti %}           | <img class="gameicon" src="https://media.retroachievements.org/Images/087732.png"> |
 | {% ragamepic 16, 166552, Super Hang-On %}                           | {% rauser Frenchy70 %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/000860.png"> |
 | {% ragamepic 2382, 168086, The Death and Return of Superman %}      | {% rauser berti %}           | <img class="gameicon" src="https://media.retroachievements.org/Images/044995.png"> |
-| {% ragamepic 20596, 164367, ~Hack~ Pepsi in Sonic the Hedgehog I %} | {% rauser ChiiniiTheComet %} | <img class="gameicon" src="https://media.retroachievements.org/Images/062437.png"> |
+| {% ragamepic 20596, 164367, <span class="tag"><span>Hack</span></span> Pepsi in Sonic the Hedgehog I %} | {% rauser ChiiniiTheComet %} | <img class="gameicon" src="https://media.retroachievements.org/Images/062437.png"> |
 
 <a href="#toc">:top:</a>
 
@@ -159,7 +159,7 @@ toc: true
 | -------------------------------------------------------- | ---------------------- | ---------------------------------------------------------------------------------- |
 | {% ragamepic 10504, 165391, Metal Gear 2: Solid Snake %} | {% rauser AppleAndo %} | <img class="gameicon" src="https://media.retroachievements.org/Images/034744.png"> |
 | {% ragamepic 32667, 171012, Psycho World %}              | {% rauser berti %}     | <img class="gameicon" src="https://media.retroachievements.org/Images/116353.png"> |
-| {% ragamepic 34905, 166092, ~Homebrew~ Transball %}      | {% rauser JarkSpore %} | <img class="gameicon" src="https://media.retroachievements.org/Images/118642.png"> |
+| {% ragamepic 34905, 166092, <span class="tag"><span>Homebrew</span></span> Transball %}      | {% rauser JarkSpore %} | <img class="gameicon" src="https://media.retroachievements.org/Images/118642.png"> |
 
 <a href="#toc">:top:</a>
 
@@ -186,8 +186,8 @@ toc: true
 | {% ragamepic 1882, 164613, Power Blade 2 %}                                | {% rauser bruhxva %}         | <img class="gameicon" src="https://media.retroachievements.org/Images/012851.png"> |
 | {% ragamepic 1910, 164887, Ring King %}                                    | {% rauser bruhxva %}         | <img class="gameicon" src="https://media.retroachievements.org/Images/012926.png"> |
 | {% ragamepic 1501, 167333, Street Fighter 2010: The Final Fight %}         | {% rauser Frenchy70 %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/110964.png"> |
-| {% ragamepic 20555, 167336, ~Homebrew~ 8BIT Music Power %}                 | {% rauser dyreschlock %}     | <img class="gameicon" src="https://media.retroachievements.org/Images/062290.png"> |
-| {% ragamepic 15162, 163944, ~Unlicensed~ Final Fantasy V %}                | {% rauser Frenchy70 %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/125974.png"> |
+| {% ragamepic 20555, 167336, <span class="tag"><span>Homebrew</span></span> 8BIT Music Power %}                 | {% rauser dyreschlock %}     | <img class="gameicon" src="https://media.retroachievements.org/Images/062290.png"> |
+| {% ragamepic 15162, 163944, <span class="tag"><span>Unlicensed</span></span> Final Fantasy V %}                | {% rauser Frenchy70 %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/125974.png"> |
 
 <a href="#toc">:top:</a>
 
@@ -198,7 +198,7 @@ toc: true
 | Game                                                       | Icon By                  | Icon Before                                                                        |
 | ---------------------------------------------------------- | ------------------------ | ---------------------------------------------------------------------------------- |
 | {% ragamepic 10255, 165395, Shadow Man %}                  | {% rauser Inirdin %}     | <img class="gameicon" src="https://media.retroachievements.org/Images/055462.png"> |
-| {% ragamepic 14357, 165981, ~Hack~ Super Donkey Kong 64 %} | {% rauser wariodyssey %} | <img class="gameicon" src="https://media.retroachievements.org/Images/087270.png"> |
+| {% ragamepic 14357, 165981, <span class="tag"><span>Hack</span></span> Super Donkey Kong 64 %} | {% rauser wariodyssey %} | <img class="gameicon" src="https://media.retroachievements.org/Images/087270.png"> |
 
 <a href="#toc">:top:</a>
 
@@ -231,7 +231,7 @@ toc: true
 | ---------------------------------------------------------- | ------------------------ | ---------------------------------------------------------------------------------- |
 | {% ragamepic 7098, 165681, Advanced V.G. %}                | {% rauser zxmega %}      | <img class="gameicon" src="https://media.retroachievements.org/Images/124573.png"> |
 | {% ragamepic 13134, 165390, Sylphia %}                     | {% rauser berti %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/018945.png"> |
-| {% ragamepic 18644, 167326, ~Unlicensed~ Hi-Leg Fantasy %} | {% rauser dyreschlock %} | <img class="gameicon" src="https://media.retroachievements.org/Images/083201.png"> |
+| {% ragamepic 18644, 167326, <span class="tag"><span>Unlicensed</span></span> Hi-Leg Fantasy %} | {% rauser dyreschlock %} | <img class="gameicon" src="https://media.retroachievements.org/Images/083201.png"> |
 
 <a href="#toc">:top:</a>
 
@@ -323,9 +323,9 @@ toc: true
 | {% ragamepic 315, 168085, The Death and Return of Superman %}                                       | {% rauser berti %}           | <img class="gameicon" src="https://media.retroachievements.org/Images/045078.png"> |
 | {% ragamepic 355, 165392, The Legend of Zelda: A Link to the Past %}                                | {% rauser ChiiniiTheComet %} | <img class="gameicon" src="https://media.retroachievements.org/Images/059119.png"> |
 | {% ragamepic 332, 164363, Zero the Kamikaze Squirrel %}                                             | {% rauser Frenchy70 %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/006314.png"> |
-| {% ragamepic 17056, 164190, ~Hack~ Cheep Cheep Challenge %}                                         | {% rauser ChiiniiTheComet %} | <img class="gameicon" src="https://media.retroachievements.org/Images/074401.png"> |
-| {% ragamepic 29083, 167331, ~Hack~ Orcus %}                                                         | {% rauser Foolacetic %}      | <img class="gameicon" src="https://media.retroachievements.org/Images/093650.png"> |
-| {% ragamepic 13246, 164364, ~Hack~ Super Mario Bros. 5 Reborn %}                                    | {% rauser ratazanga %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/039186.png"> |
+| {% ragamepic 17056, 164190, <span class="tag"><span>Hack</span></span> Cheep Cheep Challenge %}                                         | {% rauser ChiiniiTheComet %} | <img class="gameicon" src="https://media.retroachievements.org/Images/074401.png"> |
+| {% ragamepic 29083, 167331, <span class="tag"><span>Hack</span></span> Orcus %}                                                         | {% rauser Foolacetic %}      | <img class="gameicon" src="https://media.retroachievements.org/Images/093650.png"> |
+| {% ragamepic 13246, 164364, <span class="tag"><span>Hack</span></span> Super Mario Bros. 5 Reborn %}                                    | {% rauser ratazanga %}       | <img class="gameicon" src="https://media.retroachievements.org/Images/039186.png"> |
 
 <a href="#toc">:top:</a>
 
