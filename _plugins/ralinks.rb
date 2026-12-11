@@ -9,7 +9,7 @@ class RAUser < Liquid::Tag
   end
 
   def render(context)
-    "<a href=\"https://media.retroachievements.org/user/#{@user}\" target=\"_blank\" rel=\"noopener\">#{@user}</a>"
+    "<a href=\"https://retroachievements.org/user/#{@user}\" target=\"_blank\" rel=\"noopener\">#{@user}</a>"
   end
 
   Liquid::Template.register_tag 'rauser', self
@@ -22,7 +22,7 @@ class RAUserPic < Liquid::Tag
   end
 
   def render(context)
-    "<a href=\"https://media.retroachievements.org/user/#{@user}\" target=\"_blank\" rel=\"noopener\"><img class=\"rauserpic\" src=\"https://retroachievements.org/UserPic/#{@user}.png\" alt=\"#{@user}\"> #{@user}</a>"
+    "<a href=\"https://retroachievements.org/user/#{@user}\" target=\"_blank\" rel=\"noopener\"><img class=\"rauserpic\" src=\"https://media.retroachievements.org/UserPic/#{@user}.png\" alt=\"#{@user}\"> #{@user}</a>"
   end
 
   Liquid::Template.register_tag 'rauserpic', self
@@ -37,7 +37,7 @@ class RAUserPicAlt < Liquid::Tag
   def render(context)
     @user = @args[0]
     @userpic = @args[1]
-    "<a href=\"https://retroachievements.org/user/#{@user}\" target=\"_blank\" rel=\"noopener\"><img class=\"rauserpic\" src=\"https://retroachievements.org/UserPic/#{@userpic}.png\" alt=\"#{@user}\"> #{@user}</a>"
+    "<a href=\"https://retroachievements.org/user/#{@user}\" target=\"_blank\" rel=\"noopener\"><img class=\"rauserpic\" src=\"https://media.retroachievements.org/UserPic/#{@userpic}.png\" alt=\"#{@user}\"> #{@user}</a>"
   end
 
   Liquid::Template.register_tag 'rauserpicalt', self

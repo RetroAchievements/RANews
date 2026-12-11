@@ -35,7 +35,7 @@
               {% for author in authors %}
                 {% assign author_parts = author | strip | split: ":" %}
                 {% assign author_name = author_parts[0] %}
-                <a href="https://media.retroachievements.org/user/{{ author_name }}">{{ author_name }}</a>{% unless forloop.last %}, {% endunless %}
+                <a href="https://retroachievements.org/user/{{ author_name }}">{{ author_name }}</a>{% unless forloop.last %}, {% endunless %}
               {% endfor %}
             </span>
           </div>
