@@ -26,7 +26,7 @@ Every month, we would like to look back on the sets developed by our junior deve
 | ⭐    | {% ragamepic 12719, 124086, 3-D Tetris %}                                         | {% rauserpic Foolacetic %}     | {% rauserpic Homuki %}          | 4/14/2026   |
 |      | {% ragamepic 22119, 100240, Hugo 2 %}                                             | {% rauserpic Bubblegum777 %}   | {% rauserpic KiwiTaco %}        | 4/18/2026   |
 |      | {% ragamepic 7220, 112220, Catz %}                                                | {% rauserpic ThtOnePumpkin %}  | {% rauserpic Homuki %}          | 4/20/2026   |
-|      | {% ragamepic 19374, 066124, The Urbz: Sims in the City %}                         | {% rauserpic Prims %}          | {% rauserpic WheelsAndWhirls %} | 4/22/2026   |
+|  ⭐   | {% ragamepic 19374, 066124, The Urbz: Sims in the City %}                         | {% rauserpic Prims %}          | {% rauserpic WheelsAndWhirls %} | 4/22/2026   |
 |      | {% ragamepic 17949, 121724, <span class="tag"><span>Hack</span></span> Super Mario World: 30th Anniversary Edition %} | {% rauserpic LadiesMan217 %}   | {% rauserpic KiwiTaco %}        | 4/26/2026   |
 |      | {% ragamepic 31775, 114210, All Kamen Rider: Rider Generation 2 %}                | {% rauserpic Yabashiri %}      | {% rauserpic zaydoc %}          | 4/26/2026   |
 |      | {% ragamepic 9054, 090600, Fortress %}                                            | {% rauserpic MrPersonMan %}    | {% rauserpic WheelsAndWhirls %} | 4/27/2026   |
