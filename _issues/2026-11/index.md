@@ -83,6 +83,14 @@ toc_float: false
     </a>
 </div>
 <div class="section-link">
+    <a href="./rapodcast.html">
+        <div class="section-content">
+            <h1 id="rapodcast">RAPodcast</h1>
+            <p>Join the RetroAchievements community and listen to the latest RAPodcast. This months podcast has our host, TimeCrush, featuring Fridge KiwiTaco. Listen along as they discuss the Developer Compliance team, its processes for investigating reports, and their experience on the team.</p>
+        </div>
+    </a>
+</div>
+<div class="section-link">
     <a href="./jr-developer-program.html">
         <div class="section-content">
             <h1 id="jr-developer-program">Jr. Developer Program</h1>

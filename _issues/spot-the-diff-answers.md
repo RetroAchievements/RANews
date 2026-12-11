@@ -53,8 +53,8 @@ toc: true
             </tr>
         </thead>
         <tr>
-            <!-- <td><br><a href="../img/SpotTheDifferenceAnswers/2026-10.png"><img src="../img/SpotTheDifferenceAnswers/2026-10.png" width="400"></a></td>
-            <td><br><a href="../img/SpotTheDifferenceAnswers/2026-11.png"><img src="../img/SpotTheDifferenceAnswers/2026-11.png" width="400"></a></td>
+            <td><br><a href="../img/SpotTheDifferenceAnswers/2026-10.png"><img src="../img/SpotTheDifferenceAnswers/2026-10.png" width="400"></a></td>
+            <!-- <td><br><a href="../img/SpotTheDifferenceAnswers/2026-11.png"><img src="../img/SpotTheDifferenceAnswers/2026-11.png" width="400"></a></td>
             <td><br><a href="../img/SpotTheDifferenceAnswers/2026-12.png"><img src="../img/SpotTheDifferenceAnswers/2026-12.png" width="400"></a></td> -->
         </tr>
     </tbody>

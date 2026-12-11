@@ -9,7 +9,7 @@ class RAUser < Liquid::Tag
   end
 
   def render(context)
-    "<a href=\"https://retroachievements.org/user/#{@user}\" target=\"_blank\" rel=\"noopener\">#{@user}</a>"
+    "<a href=\"https://media.retroachievements.org/user/#{@user}\" target=\"_blank\" rel=\"noopener\">#{@user}</a>"
   end
 
   Liquid::Template.register_tag 'rauser', self
@@ -22,7 +22,7 @@ class RAUserPic < Liquid::Tag
   end
 
   def render(context)
-    "<a href=\"https://retroachievements.org/user/#{@user}\" target=\"_blank\" rel=\"noopener\"><img class=\"rauserpic\" src=\"https://retroachievements.org/UserPic/#{@user}.png\" alt=\"#{@user}\"> #{@user}</a>"
+    "<a href=\"https://media.retroachievements.org/user/#{@user}\" target=\"_blank\" rel=\"noopener\"><img class=\"rauserpic\" src=\"https://retroachievements.org/UserPic/#{@user}.png\" alt=\"#{@user}\"> #{@user}</a>"
   end
 
   Liquid::Template.register_tag 'rauserpic', self
